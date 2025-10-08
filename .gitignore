@@ -1,0 +1,96 @@
+# --------------------------------------------
+# Python
+# --------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.pkl
+
+# Virtual environments
+venv/
+.env/
+.envrc
+.venv/
+Pipfile
+Pipfile.lock
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# C extensions
+*.c
+
+# --------------------------------------------
+# Test / Coverage
+# --------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+htmlcov/
+
+# --------------------------------------------
+# Editor / IDE
+# --------------------------------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+.DS_Store
+Thumbs.db
+
+# --------------------------------------------
+# Docker / Build Artifacts
+# --------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.bak
+*.tmp
+*.log
+*.tar.gz
+*.zip
+
+# Docker runtime
+docker-compose.override.yml
+.env.docker
+*.pid
+*.sock
+
+# --------------------------------------------
+# Node / Frontend (if added later)
+# --------------------------------------------
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# --------------------------------------------
+# FastAPI / Uvicorn specific
+# --------------------------------------------
+*.db
+*.sqlite
+instance/
+*.db-journal
+
+# --------------------------------------------
+# System Files
+# --------------------------------------------
+*.bak
+*.tmp
+*.old
+*.orig
+*.rej
